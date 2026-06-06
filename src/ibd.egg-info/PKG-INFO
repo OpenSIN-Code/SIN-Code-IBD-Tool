@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: ibd
+Version: 0.1.0
+Summary: Intent-Based Diffing — semantic code diff that understands structural changes
+Author-email: OpenSIN-Code <dev@opensin-code.org>
+License: MIT
+Keywords: diff,ast,semantic,code-analysis
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.9.0
+Requires-Dist: tree-sitter>=0.20.0
+Requires-Dist: tree-sitter-python>=0.20.0
+Requires-Dist: tree-sitter-go>=0.20.0
+Requires-Dist: tree-sitter-typescript>=0.20.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+
+# IBD — Intent-Based Diffing
+
+IBD is a semantic code diff tool that understands *what* changed structurally, not just which lines were modified. It parses source code into ASTs, compares them recursively, and reports high-level changes like "function added", "parameter removed", "class renamed", or "import changed". This makes it ideal for code review, changelog generation, and refactoring verification.

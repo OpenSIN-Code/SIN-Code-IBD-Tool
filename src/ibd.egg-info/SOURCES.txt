@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/ibd/__init__.py
+src/ibd/cli.py
+src/ibd/differ.py
+src/ibd.egg-info/PKG-INFO
+src/ibd.egg-info/SOURCES.txt
+src/ibd.egg-info/dependency_links.txt
+src/ibd.egg-info/entry_points.txt
+src/ibd.egg-info/requires.txt
+src/ibd.egg-info/top_level.txt
+tests/test_differ.py
