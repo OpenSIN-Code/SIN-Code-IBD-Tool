@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Tests for IBD differ module.
 
 Docs: test_differ.doc.md

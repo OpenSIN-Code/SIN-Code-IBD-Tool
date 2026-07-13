@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Typer CLI for IBD — Intent-Based Diffing.
 
 Docs: cli.doc.md

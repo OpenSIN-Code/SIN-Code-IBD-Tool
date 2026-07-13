@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Core diff logic for IBD — compares two ASTs and reports structural changes.
 
 Uses tree-sitter for Python/Go/TypeScript parsing. Falls back to Python's
